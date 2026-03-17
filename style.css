@@ -1,0 +1,798 @@
+*{
+    padding: 0;margin: 0;
+    color: white;
+}
+
+
+:root{
+    --play_opacity : 0
+}
+
+
+::-webkit-scrollbar{
+    width: 0.5vw;
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(46, 46, 46);
+}
+::-webkit-scrollbar-track{
+    background-color: rgb(37, 37, 37);
+}
+
+
+
+
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.nflex{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+
+
+.card{
+    /* background-color: orange; */
+    width: 99%;
+    height: 10vh;
+    /* border: 2px solid rgb(68, 68, 68); */
+    border-radius: 6px;
+    justify-content:left;
+    cursor: pointer;
+    /* margin: 50px  0px; */
+}
+.cimg{
+    /* background-color: aqua; */
+    /* object-fit: scale-down; */
+    width: 15%;
+    height: 70%;
+    /* border: white 5px solid; */
+    margin: 5%;
+}
+
+.cdata{
+    /* background-color: orange; */
+    width: 60%;
+    height: 110%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.di{
+    /* background-color: orange; */
+    width: 100%;
+    max-height: 43% ;
+    overflow: hidden;
+    font-size: 1.2rem;
+}
+.dii{
+    font-size: 0.7rem;
+}
+.card:hover{
+    background-color: rgb(34, 34, 34);
+    width: 99%;
+    height: 10.1vh;
+    border-radius: 6px;
+    transition: all ease 0.5s;
+}
+.playy{
+    /* background-color: orange; */
+    height: 90%;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+
+
+
+.icard{
+    flex-direction: column;
+    background-color: rgb(49, 49, 49);
+    width: 13vw;
+    height: 25vh;
+    margin: 3vh;
+    border-radius: 6px;
+    justify-content:left;
+    position: relative;
+    cursor: pointer;
+}
+.icimg{
+    /* background-color: aqua; */
+    /* object-fit: scale-down; */
+    width: 90%;
+    height: 60%;
+    /* border: white 5px solid; */
+    margin: 5%;
+}
+.igren{
+    position: absolute;
+    top: 45%;
+    right: 20%;
+    /* opacity: 0.0; */
+    background-color: violet;
+    border-radius: 30px;
+    filter: invert(1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: var( --play_opacity );
+    transition: all ease 0.5s ;
+}
+.igren :hover{
+    transform: translate( 20vh ) ;
+    opacity: 1;
+}
+.icdata{
+    /* background-color: aqua; */
+    width: 90%;
+    height: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+}
+.idi{
+    font-size: 1rem;
+}
+.idii{
+    font-size: 0.7rem;
+}
+.icard:hover{
+    background-color: rgb(85, 85, 85);
+    width: 13.1vw;
+    height: 31vhvh;
+    border-radius: 6px;
+    transition: all ease 0.5s;
+    --play_opacity : 1
+}
+
+
+
+
+
+
+
+
+
+
+body{
+    background-color: black;
+}
+.page{
+    height: 100vh;
+}
+
+
+.box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+    /* background-color: rgb(21, 21, 21); */
+    height: 87%;
+    /* border: 5px solid ; */
+    /* border-radius: 15px; */
+}
+
+.boxx{
+    display: grid;
+    background-color: rgb(20, 20, 20);
+    /* border: 5px solid; */
+    border-radius: 5px;
+    margin: 1vh;
+}
+
+.left{
+    /* background-color: thistle; */
+    display: flex;
+    flex-direction: column;
+    /* gap: 5vh; */
+    width: 30%;
+    height: 100%;
+    /* border: 5px solid red; */
+    /* border-radius: 15px; */
+}
+.home{
+    /* background-color: red; */
+    height: 20%;
+    grid-template-areas: " p p i i" 
+                        "p p ii ii" ;
+    /* align-items: center; */
+    /* justify-content: ce; */
+    /* transition: all ease 5s; */
+    cursor: pointer;
+}
+.home :hover{
+    color: aquamarine;
+    font-size: 20px;
+}
+
+.spoti{
+    /* margin: 3vh; */
+    /* background-color: aliceblue; */
+    width: 50%;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    align-self: center;
+    justify-self: center;
+    grid-area: p ;
+}
+.hi{
+    height: 10vh;
+    /* grid-area: p; */
+    align-self: center;
+    justify-self: center;
+    /* border: 5px orange solid; */
+    border-radius: 80px;
+    width: 30%;
+}
+.sn{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    font-size: larger;
+}
+.hii{
+    grid-area: i;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+.hiii{
+    grid-area: ii;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+
+.menu{
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+}
+.mi{
+    height: 10%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    
+}
+.mil{
+    margin-left: 5%;
+    gap: 1vw;
+}
+.mil svg{
+
+    fill: white;
+    /* outline: black; */
+}
+.mir{
+    margin-right:  5%;
+    gap: 2vw;
+}
+
+
+.mii{
+    /* justify-content: baseline; */
+    align-items: center;
+    justify-content: left;
+    margin-left: 1vw;
+    /* background-color: orange; */
+    height: 80%;
+    /* gap: 1vh; */
+}
+.pp{
+    justify-content: left;
+    margin-left: 1%;
+}
+.plist{
+    background-color: rgba(59, 59, 59 , 0.5);
+    padding: 1vh 3vh;
+    border-radius: 19px;    
+    margin: 1vh;
+    justify-self: left;
+}
+.top{
+    align-items: center;
+    justify-content: space-between;
+}
+.top:first-child{
+    margin-left: 1vw;
+}
+.rec{
+    margin-right: 2vw;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10%;
+    padding-bottom: 2vh;
+}
+
+
+.miilst{
+    overflow-y: scroll;
+    overflow-x: hidden;
+    max-height: 85%;
+    object-fit: cover;
+    /* background-color: orange; */
+}
+
+
+
+
+
+
+
+
+
+
+
+.cen{
+    /* background-color: thistle; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70%;
+    /* width: min-content; */
+    height: 100%;
+    /* border: 5px solid blue; */
+    /* border-radius: 15px; */
+}
+.ceni{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 98%;
+}
+.nav{
+    background-color: rgba(20, 20, 20 , 0.5) ;
+    /* background-color: aqua; */
+    height: 20%;
+}
+.pro{
+    height: 50%;
+    /* background-color: orange; */
+    justify-content: space-between;
+}
+.prol{
+    display: flex;
+    justify-content: space-between;
+    gap: 20%;
+    margin-left: 5%;
+    /* background-color: gray; */
+
+}
+.ham{
+    display: none;
+}
+.prol svg {
+    background-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    
+}
+.pror{
+    /* background-color: red; */
+    justify-content: right;
+    width: 70%;
+}
+.prem{
+    background-color: white;
+    color: black;
+    padding: 1vh 3vh;
+    border-radius: 30px;
+}
+.iapp{
+    background-color: black;
+    padding: 1vh 3vh;
+    border-radius: 30px;
+    font-weight: bolder ;
+}
+.bell{
+    background-color: black;
+    padding: 0.5vh 1vh;
+    border-radius: 50px;
+    font-weight: bolder ;
+}
+.account{
+    background-color: red;
+    padding: 0.5vh 1.2vh;
+    border: 5px solid black;
+    border-radius: 20px;
+    font-weight: bolder ;
+    margin-right: 3%;
+}
+
+
+
+
+.fil{
+    /* background-color: thistle; */
+    height: 50%;
+    justify-content: left;
+    /* gap: 1%; */
+}
+.fili{
+    background-color: rgba(65, 65, 65, 0.8);
+    border-radius: 30px;
+    padding: 1% 2%;
+    margin: 1%;
+}
+
+
+.res{
+    display: flex;
+    flex-wrap: wrap;
+    height: 80%;
+    max-height: 80%;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    background-color: rgba(29, 29, 29 , 0.6);
+}
+
+
+
+
+
+
+
+
+
+
+
+.right{
+    /* background-color: thistle; */
+    display: fl ex;
+    width: 30%;
+    height: 98%;
+    /* border: 5px solid orange; */
+    border-radius: 8px;
+
+}
+.ri{
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+}
+.ti{
+    /* background-color: orange; */
+    height: 10%;
+    width: 100%;
+    justify-content: space-between;
+}
+.ti > *{
+    margin: 20px;
+}
+.more > *{
+    margin: 10px;
+}
+.more_info{
+    cursor: pointer;;
+}
+.close_info{
+    /* background-color: orange; */
+    cursor: pointer;
+}
+
+
+
+
+.tii{
+    /* background-color: red;    */
+    /* flex-direction: column; */
+    /* height: 80%; */
+    align-items: center;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    height: 90%;
+    width: 100%;
+}
+
+
+.soim{
+    /* background-color: orange; */
+    width: 95%;
+    height: 60%;
+    margin: auto;
+    margin-top: 2%;
+}
+
+.soinf{
+    /* background-color: orange; */
+    margin: auto;
+    margin-top: 1vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 95%;
+    max-height: 40%;
+    font-size: 1.1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.foot{
+    background-color: rgb(46, 103, 70);
+    /* background-color: rgb(42, 111, 19); */
+    /* border: 5px solid grey; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 11%;
+    position: fixed;
+    bottom: 1vh;
+    width: 100%;
+    border-radius: 15px;
+}
+.bot_normal{
+    width: 30%;
+}
+.fi{
+    /* background-color: orange; */
+    height: 100%;
+    /* border: greenyellow 5px solid; */
+    /* border-radius: 20px; */
+}
+.fii{
+    flex-direction: column;
+    /* background-color: aqua; */
+    width: 40%;
+}
+.timer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.seek{
+    width: 80%;
+    height: 20%;
+    margin: 2%;
+    background-color: white;
+    border: white 3px solid;
+    border-radius: 15px;
+    position: relative;
+    cursor: pointer;
+}
+.song_seek{
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: white;
+    width: 1vw;
+    height: 2vh;
+    position: absolute;
+    bottom: -8px;
+    transition: ease 0.5s all ;
+    z-index: 5;
+}
+.boldseek{
+    background-color: greenyellow;
+    /* border: 5px solid greenyellow; */
+    width: 1%;
+    height: 1.5vh;
+    position: absolute;
+    bottom: -5px;
+    left: 0px;
+    transition: ease 0.5s all ;
+    z-index: 1;
+}
+
+.controls{
+    /* background-color: red;   */
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.controls >*{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.controls :hover{
+    background-color: black;
+    border-radius: 10px;
+}
+
+
+.fiii{
+    /* background-color: thistle; */
+    height: 100%;
+    justify-content: right ;
+    gap: 10%;
+}
+
+.fiii > *{
+    margin: 5px;
+}
+.fiii > * :hover{
+    cursor: pointer;
+    height: 100%;
+}
+.volumeseek{
+    display: flex;
+    width: 25%;
+    align-items: center;
+    justify-content: center;
+    /* background-color: orange; */
+    gap: 10%;
+}
+.rrr{
+    accent-color: black;
+}
+.vseek{
+    width: 70%;
+    height: 1%;
+    background-color: white;
+    border: 3px solid white;
+}
+.round{
+    background-color: rgb(0, 0, 0);
+    border: black 5px solid;
+    width: 0.1vw;
+    height: 0.1vh;
+    /* position: absolute; */
+    /* bottom: 34px; */
+}
+.fullscr{
+    margin-right:  10%;
+}
+.cham{
+    position: fixed;
+    right: -10vw ;
+    /* width: 8vw; */
+    top: 5vh;
+    background-color: greenyellow;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all ease 1s;
+    z-index: 10;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* adding the media query */
+
+@media ( max-width : 1000px ) {
+    *{
+        font-size: 0.8rem;
+    }
+    .card{
+        width: 90%;
+        height: 20%;
+        /* background-color: rgb(32, 32, 32); */
+        /* background-color: orange ; */
+        /* height: 20%; */
+        margin: 1% 0%;
+    }
+    .icard{
+        /* background-color: orange; */
+        width: 33vw;
+        height: 20vh;
+    }
+    .icard:hover{
+        background-color: rgb(85, 85, 85);
+        width: 33.1vw;
+        height: 31vhvh;
+        border-radius: 6px;
+        transition: all ease 0.5s;
+        
+    }
+
+    .page{
+        /* background-color: orange; */
+        width: 100%;
+    }
+    .box{
+        /* background-color: orange; */
+        width: 100%;
+    }
+    .left{
+        /* border: solid aqua 10px; */
+        background-color: rgb(42, 42, 42);
+        position: absolute;
+        width: 45vh;
+        height: 100%;
+        left: -50vh ;
+        top: 0px;
+        transition: all ease 1s;
+        z-index: 10;
+    }
+    .ham{
+        /* background-color: orange; */
+        cursor: pointer;
+        display: contents ;
+        font-size: 20px;
+        height: 50vh;
+        width: 5vw;
+    }
+    .remove_svg{
+        display: none;
+    }
+    .ceni{
+        /* background-color: orange; */
+        width: 100vw ;
+    }
+    .nav{
+        /* background-color: orange; */
+        height: 10vh;
+    }
+    .iapp{
+        display: none;
+    }
+    .cen{
+        width: 100vw;
+        /* background-color: orange; */
+    }
+    .foot{
+        flex-direction: column;
+        height: fit-content;
+        position: fixed;
+        bottom: 0px;
+    }
+    .fi{
+        /* background-color: orange; */
+        width: 100%;
+
+    }
+    .fii{
+        width: 100%;
+        margin: 10px;
+    }
+    .fiii{
+        /* background-color: orange; */
+        display: none;
+    }
+    .timer{
+        width: 90%;
+        /* background-color: orange; */
+    }
+    .menu{
+        /* background-color: orange ; */
+    }
+    .miilst{
+        /* background-color: aqua; */
+        max-height: 95%;
+    }
+
+    
+}
+
